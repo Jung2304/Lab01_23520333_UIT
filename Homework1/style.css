@@ -1,0 +1,101 @@
+#image-box {
+  display: flex;
+  align-items: flex-start;
+  margin: 30px 20px;
+}
+
+#image {
+  height: 200px;
+  width: 200px;
+}
+
+#infor-box {
+  padding-left: 2%;
+  font-size: large;
+}
+
+#exp-box {
+  font-size: 20px;
+  padding-left: 2%;
+}
+
+.boxes {
+  display: flex;
+  gap: 100px;
+  padding-left: 2%;
+  font-size: 20px;
+}
+
+.experiences {
+  color: blue;
+  font-size: 30px ;
+  padding-left: 2%;
+  margin-top: -1px;
+  margin-bottom: -1px;
+}
+
+.skill {
+  color: blue;
+  font-size: 30px ;
+  padding-left: 2%;
+  margin-top: -1px;
+  margin-bottom: -1px;
+}
+
+.languages {
+  color: blue;
+  font-size: 30px ;
+  padding-left: 2%;
+  margin-top: -1px;
+  margin-bottom: -1px;
+}
+
+.contacts  {
+  color: blue;
+  font-size: 30px ;
+  padding-left: 2%;
+  margin-top: -1px;
+  margin-bottom: 20px;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 150px;
+  height: 100%;
+  background: #111;
+  padding-top: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar a {
+  padding: 15px;
+  text-decoration: none;
+  color: white;
+  display: block;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+  background: teal;
+  color: white;
+}
+
+/* Content */
+.content {
+  margin-left: 160px; /* make space for sidebar */
+  padding: 20px;
+}
+
+section {
+  height: 100vh; /* each section fills screen height */
+  padding: 20px;
+}
